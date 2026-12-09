@@ -1,20 +1,19 @@
-﻿# Artem Zhadan · Артём Жадан
+﻿# Artem Zhadan
 
-AI-инженер и Linux / DevOps-инженер. Разрабатываю прикладные LLM-интеграции, автоматизирую рабочие процессы и сопровождаю Linux-сервисы.
+I build LLM-powered tools and integrations, and maintain Linux services. My projects cover application automation, deployments, monitoring, and incident diagnosis.
 
-## Избранные проекты
+## Selected projects
 
-| Проект | Что можно посмотреть |
+| Project | What to look at |
 | --- | --- |
-| [Голосовой ИИ-ассистент](https://github.com/ZhadikMe/fl-voice-assistant) | Python-бот готовит черновики по базе знаний и переписке, принимает голосовые правки и отправляет ответ после подтверждения. Есть вымышленный демо-сценарий и автотесты. |
-| [DevOps-стенд на Flask](https://github.com/ZhadikMe/Zmeika) | Небольшое приложение для практики CI/CD, Docker, Kubernetes и мониторинга. В репозитории есть манифесты и материалы по развёртыванию. |
-| [Uptime Kuma как код](https://github.com/ZhadikMe/uptime-kuma-iac) | Конфигурация Terraform для стенда проверки доступности. |
-| [Практикум DevSecOps](https://github.com/ZhadikMe/devsecops-praktikum) | Учебные материалы и примеры к практикуму. |
+| [Voice-enabled AI assistant](https://github.com/ZhadikMe/fl-voice-assistant) | Python and Telegram workflow that drafts replies from conversation history and a knowledge base, accepts voice edits, and sends after human approval in the demo. |
+| [Snake DevOps sandbox](https://github.com/ZhadikMe/Zmeika) | A small Flask application used to practice CI/CD, Docker, Kubernetes, and monitoring. Includes deployment manifests and documentation. |
+| [DevSecOps practicum](https://github.com/ZhadikMe/devsecops-praktikum) | Teaching materials, worked examples, and diagrams for a DevSecOps practicum. |
+| [SEO Bot](https://github.com/ZhadikMe/seobot) | A tool for generating SEO-oriented websites. |
+| [Linux Monitoring and Recovery Lab](https://github.com/ZhadikMe/linux-monitoring-lab) | A reproducible Nginx upstream failure, with Prometheus probe data, an alert, and recovery verification. |
 
-## Направления
+**AI:** Python, TypeScript, LLM APIs, Telegram, webhooks, and human review.
 
-- **AI:** Python, TypeScript, LLM API, Telegram, вебхуки, база знаний, проверка и подтверждение ответов.
-- **DevOps:** Linux, Nginx, Docker, CI/CD, Prometheus, Grafana, Loki, резервное копирование.
-- **ИБ:** профильное направление обучения, техническая документация и учебные материалы по DevSecOps.
+**Infrastructure:** Linux, Nginx, Docker, CI/CD, Prometheus, Grafana, Loki, and backups.
 
 [GitLab](https://gitlab.com/ZhadikMe)
